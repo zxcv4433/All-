@@ -1,0 +1,6 @@
+﻿group_name,group_key,group_id,user_id,role,joined
+tajirly-licensing,key:tajirly-licensing,d068da6a-fa5c-4d1f-a29a-8dbc01a3c8a5,9028b670-bad9-4a61-842e-8c9ffd09c13d,owner,2026-08-10T15:40:46.212636+00:00
+shop,key:shop,95e8703d-1f69-4370-b498-0ad3908b2261,9028b670-bad9-4a61-842e-8c9ffd09c13d,owner,2026-08-06T22:27:53.528355+00:00
+orders,key:orders,b461bf05-6d06-484a-a759-6489123abd45,9028b670-bad9-4a61-842e-8c9ffd09c13d,owner,2026-08-06T22:24:09.398879+00:00
+tajirly-merchants,key:tajirly-merchants,1b66907f-c774-4b9c-9d2d-992c8194cf84,9028b670-bad9-4a61-842e-8c9ffd09c13d,owner,2026-08-16T09:02:19.657467+00:00
+Tajirly Licensing,__retired:fb96ef85:tajirly-licensing,fb96ef85-eeef-4054-8797-95276d9be65f,9028b670-bad9-4a61-842e-8c9ffd09c13d,owner,2026-08-10T17:12:10.840961+00:00
