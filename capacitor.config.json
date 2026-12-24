@@ -1,0 +1,7 @@
+{
+  "appId": "com.tajirly.merchant",
+  "appName": "تاجر لي",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
