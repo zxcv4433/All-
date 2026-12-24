@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Tajawal:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: 8 24 22;
+  --color-primary: 46 196 141;
+  --color-secondary: 212 168 44;
+}
+
+* {
+  font-family: 'Tajawal', sans-serif;
+}
+
+.font-display {
+  font-family: 'Cairo', sans-serif;
+}
+
+html, body {
+  overscroll-behavior: none;
+}
+
+::-webkit-scrollbar { width: 0px; height: 0px; }
+
+.card-surface {
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.rise-in { animation: riseIn 0.5s ease both; }
+
+@keyframes coinFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(8deg); }
+}
+.coin-float { animation: coinFloat 2.4s ease-in-out infinite; }
